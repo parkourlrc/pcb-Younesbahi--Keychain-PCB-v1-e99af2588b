@@ -11,6 +11,12 @@ The board uses USB 5V to power an LED through a resistor. The USB data lines are
 | C2076063   | 1 kΩ Resistor 0603      | 5        | 0.52           | 2.60            | https://www.lcsc.com/product-detail/C2076063.html                    | 2.94                      |                        |
 | PCB        | PCB Manufacturing       | 5        | 0.44           | 2.20            | https://jlcpcb.com/                                                  | 2.49                      | 8.10                   |
 | **Total**  |                         |          |                |                 |                                                                      |                           | **24.88**              |
+### Built Design
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/44e61ee3-fcc1-43cc-9fcf-132d61b46c59" width="300">
+  <img src="https://github.com/user-attachments/assets/f582e3f4-d296-433a-9221-01a3baaec012" width="300">
+    <img src="https://github.com/user-attachments/assets/2bbaf1d5-acab-4ee6-876c-819c23f76cea" width="400">
+</p>
 
 ### Rendered PCB
 <p align="center">
